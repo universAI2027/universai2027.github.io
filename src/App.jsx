@@ -131,7 +131,13 @@ function Home() {
         <div><p className="eyebrow">THE PEOPLE BEHIND THE SCIENCE</p><h2>A meeting of minds.</h2><p></p></div>
         <div className="community-details">{communityGroups.map(({ title, members, note }) => <div key={title}>
           <h3>{title}</h3>
-          {members.length ? <ul className="community-members">{members.map(name => <li key={name}>{name}</li>)}</ul> : <span>To be announced</span>}
+          {members.length ? <ul className="community-members">{members.map(member => {
+            const { name, affiliation } = typeof member === 'string' ? { name: member } : member;
+            return <li key={name}>
+              <strong className="community-member-name">{name}</strong>
+              {affiliation && <small className="community-member-affiliation">{affiliation}</small>}
+            </li>;
+          })}</ul> : <span>To be announced</span>}
           {note && <span>{note}</span>}
         </div>)}</div>
       </Container>

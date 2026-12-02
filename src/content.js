@@ -6,13 +6,17 @@ export const conference = {
 };
 
 // Edit each group's members independently. Empty lists display "To be announced".
-// Replace the fictional local committee names and remove its note when confirmed.
+// Members can be names or objects with separate name and affiliation fields.
 export const communityGroups = [
   { title: 'Invited speakers', members: [] },
   { title: 'Scientific organizing committee', members: [] },
   {
     title: 'Local organizing committee',
-    members: ["Vasilis Efthymiou HUA", "Yannis Liodakis FORTH", "Kostas Petrakis Netcompany"],
+    members: [
+      { name: 'Vasilis Efthymiou', affiliation: 'Harokopio University of Athens' },
+      { name: 'Yannis Liodakis', affiliation: 'Foundation for Research & Technology – Hellas' },
+      { name: 'Kostas Petrakis', affiliation: 'Netcompany' },
+    ],
     note: '',
   },
 ];

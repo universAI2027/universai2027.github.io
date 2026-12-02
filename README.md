@@ -35,7 +35,7 @@ Update `index.html` as well when finalizing the conference title and search desc
 
 The venue page uses the `venue` object in `src/content.js`. To replace the four photo placeholders, put photos in `public/venue/`, set each `photos` entry's `src` to a relative path such as `venue/exterior.jpg`, and add descriptive `alt` text. The gallery supports previous/next buttons, direct photo selection, and left/right arrow keys while its controls are focused. It does not advance automatically. Venue copy uses this site's conference name and dates, not the dates of the reference event.
 
-Edit `communityGroups` in `src/content.js` to update invited speakers, the scientific organizing committee, and the local organizing committee independently. Each group has its own `members` list of names; an empty list shows "To be announced". The three local committee names are fictional placeholders. Replace them and remove that group's `note` when the names are confirmed.
+Edit `communityGroups` in `src/content.js` to update invited speakers, the scientific organizing committee, and the local organizing committee independently. Each group has its own `members` list; an empty list shows "To be announced". Use `{ name: 'Name Surname', affiliation: 'Institution' }` for a bold name with a smaller, regular-weight affiliation aligned underneath. Plain name strings are also supported.
 
 UniversAI 2.0 is a **working title inferred from the workspace name**. The event dates, venue, fees, deadlines, speakers, committees, and submission/registration services are unconfirmed. All are marked accordingly. Scientific themes and the code of conduct are draft copy for review. There are no payment or data-collection forms in this skeleton.
 
